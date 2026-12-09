@@ -10,15 +10,15 @@
 
 ## 社区技能推荐
 
-以下为社区开源的优秀安全技能，按 Star 数降序排列，数据更新于 2026-12-08。
+以下为社区开源的优秀安全技能，按 Star 数降序排列，数据更新于 2026-12-09。
 
 ### 攻防渗透
 
 | 技能 | Star | 更新时间 | 说明 | 仓库 |
 | --- | --- | --- | --- | --- |
-| `Claude-BugHunter` | ![GitHub Repo stars](https://img.shields.io/github/stars/elementalsouls/Claude-BugHunter?style=for-the-badge&label=%E2%AD%90) | 2026-12-08 | 红队 / 外部渗透漏洞挖掘技能包 —— 82 个 skill + 15 个 slash command + 681 份已披露报告模式（覆盖 24 类核心漏洞）+ 企业身份与基础设施攻击矩阵，聚焦 bug bounty 与红队行动方法论 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
+| `Claude-BugHunter` | ![GitHub Repo stars](https://img.shields.io/github/stars/elementalsouls/Claude-BugHunter?style=for-the-badge&label=%E2%AD%90) | 2026-12-09 | 红队 / 外部渗透漏洞挖掘技能包 —— 82 个 skill + 15 个 slash command + 681 份已披露报告模式（覆盖 24 类核心漏洞）+ 企业身份与基础设施攻击矩阵，聚焦 bug bounty 与红队行动方法论 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
 | `Claude-Red` | ![GitHub Repo stars](https://img.shields.io/github/stars/SnailSploit/Claude-Red?style=for-the-badge&label=%E2%AD%90) | 2026-11-17 | 37 个即插即用的攻击性安全技能 —— Web 攻击（SQLi/XSS/SSRF/SSTI/XXE）、Shellcode 编写、EDR 规避、漏洞利用开发、红队行动、OSINT、模糊测试等 | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) |
-| `raptor` | ![GitHub Repo stars](https://img.shields.io/github/stars/gadievron/raptor?style=for-the-badge&label=%E2%AD%90) | 2026-12-08 | 将 Claude Code 转为通用攻防安全 agent，覆盖侦察 → 入侵 → 横向移动 → 后渗透全流程，自动编排攻击链（疑为 GitHub Trending 榜首的全自动 AI 渗透测试员） | [gadievron/raptor](https://github.com/gadievron/raptor) |
+| `raptor` | ![GitHub Repo stars](https://img.shields.io/github/stars/gadievron/raptor?style=for-the-badge&label=%E2%AD%90) | 2026-12-09 | 将 Claude Code 转为通用攻防安全 agent，覆盖侦察 → 入侵 → 横向移动 → 后渗透全流程，自动编排攻击链（疑为 GitHub Trending 榜首的全自动 AI 渗透测试员） | [gadievron/raptor](https://github.com/gadievron/raptor) |
 | `ctf-skills` | ![GitHub Repo stars](https://img.shields.io/github/stars/ljagiello/ctf-skills?style=for-the-badge&label=%E2%AD%90) | 2026-12-06 | CTF 全类别解题技能 —— 覆盖 Web 漏洞利用、二进制 Pwn、密码学、逆向、取证、OSINT 等题型，按挑战类型自动匹配方法论 | [ljagiello/ctf-skills](https://github.com/ljagiello/ctf-skills) |
 | `Claude-OSINT` | ![GitHub Repo stars](https://img.shields.io/github/stars/elementalsouls/Claude-OSINT?style=for-the-badge&label=%E2%AD%90) | 2026-10-21 | OSINT / 侦察技能包 —— 8 个 skill、100+ 侦察能力、80 个 secret-regex 模式、80+ Google dorks、9 个只读凭证验证器、27 个攻击路径模板，约万行结构化 tradecraft | [elementalsouls/Claude-OSINT](https://github.com/elementalsouls/Claude-OSINT) |
 | `iothackbot` | ![GitHub Repo stars](https://img.shields.io/github/stars/BrownFineSecurity/iothackbot?style=for-the-badge&label=%E2%AD%90) | 2026-11-19 | IoT 渗透测试技能集 + 混合 IoT pentest 工具链（固件分析、硬件接口、无线协议等） | [BrownFineSecurity/iothackbot](https://github.com/BrownFineSecurity/iothackbot) |
@@ -37,7 +37,7 @@
 | `av-evasion-skills` | ![GitHub Repo stars](https://img.shields.io/github/stars/bluechips-zhao/av-evasion-skills?style=for-the-badge&label=%E2%AD%90) | 2026-09-27 | Shellcode 免杀技能 v5.2 —— Indirect Syscall、ETW 补丁、Module Stomping、.text Code Cave、IPv4/XOR 混淆、HeapAlloc 缓冲等技术，从静态特征、行为轨迹、EDR 感知三层绕过主流杀软与 EDR（Python 处理脚本 + C Loader 完整生成链） | [bluechips-zhao/av-evasion-skills](https://github.com/bluechips-zhao/av-evasion-skills) |
 | `web3-bug-bounty-hunting-ai-skills` | ![GitHub Repo stars](https://img.shields.io/github/stars/Awarexone/web3-bug-bounty-hunting-ai-skills?style=for-the-badge&label=%E2%AD%90) | 2026-11-29 | Web3 智能合约安全技能 —— 基于 2,749 份 Immunefi 报告与 681 个 DeFiHack 复现案例构建的 18 个 skill | [Awarexone/web3-bug-bounty-hunting-ai-skills](https://github.com/Awarexone/web3-bug-bounty-hunting-ai-skills) |
 | `kali-pentest` | ![GitHub Repo stars](https://img.shields.io/github/stars/x-glacier/kali-pentest?style=for-the-badge&label=%E2%AD%90) | 2026-06-25 | Kali Linux 渗透测试技能 —— 269 个 CLI 工具 14 类，agent 经 SSH/Docker 接入 Kali 后自主规划攻击路径、跨阶段整合分析并产出结构化报告；15 场景 playbook、授权检查与高危动作人工确认门，支持 Claude Code/OpenClaw/Hermes | [x-glacier/kali-pentest](https://github.com/x-glacier/kali-pentest) |
-| `CkSKILLS` | ![GitHub Repo stars](https://img.shields.io/github/stars/zhaji2333/CkSKILLS?style=for-the-badge&label=%E2%AD%90) | 2026-11-30 | SRC 漏洞挖掘 Agent 技能体系 —— 系统级提示词 + 14 个专项安全测试 skill 知识库 | [zhaji2333/CkSKILLS](https://github.com/zhaji2333/CkSKILLS) |
+| `CkSKILLS` | ![GitHub Repo stars](https://img.shields.io/github/stars/zhaji2333/CkSKILLS?style=for-the-badge&label=%E2%AD%90) | 2026-12-08 | SRC 漏洞挖掘 Agent 技能体系 —— 系统级提示词 + 14 个专项安全测试 skill 知识库 | [zhaji2333/CkSKILLS](https://github.com/zhaji2333/CkSKILLS) |
 | `osint-skill` | ![GitHub Repo stars](https://img.shields.io/github/stars/smixs/osint-skill?style=for-the-badge&label=%E2%AD%90) | 2026-03-10 | OSINT 目标调查技能 —— 从一个名字出发生成带置信度评分的调查档案（经历图谱、关联网络），支持 Claude Code / OpenClaw / Codex | [smixs/osint-skill](https://github.com/smixs/osint-skill) |
 | `quillshield_skills` | ![GitHub Repo stars](https://img.shields.io/github/stars/quillai-network/quillshield_skills?style=for-the-badge&label=%E2%AD%90) | 2026-11-24 | QuillShield 智能合约审计方法论技能 —— 10 个结构化 skill 覆盖重入、预言机/闪电贷、代理升级、状态不变量推断与语义防护缺口检测，支持 Claude Code / Cursor，已被 ethereum.org 官方工具目录收录 | [quillai-network/quillshield_skills](https://github.com/quillai-network/quillshield_skills) |
 | `web3-skills` | ![GitHub Repo stars](https://img.shields.io/github/stars/DarkNavySecurity/web3-skills?style=for-the-badge&label=%E2%AD%90) | 2026-07-21 | Web3 安全技能包 —— 智能合约审计、区块链客户端审计与链上漏洞利用调查，支持 Claude Code / Codex | [DarkNavySecurity/web3-skills](https://github.com/DarkNavySecurity/web3-skills) |
@@ -73,7 +73,7 @@
 | `code-audit` | ![GitHub Repo stars](https://img.shields.io/github/stars/3stoneBrother/code-audit?style=for-the-badge&label=%E2%AD%90) | 2026-02-13 | 通用代码审计 —— 支持 55+ 漏洞类型，双轨审计模型（自动化 + 专家模式），覆盖 Java/Python/Go/PHP/JS/C 等多语言 | [3stoneBrother/code-audit](https://github.com/3stoneBrother/code-audit) |
 | `claude-code-owasp` | ![GitHub Repo stars](https://img.shields.io/github/stars/agamm/claude-code-owasp?style=for-the-badge&label=%E2%AD%90) | 2026-11-04 | OWASP 安全规范技能 —— Top 10:2025、ASVS 5.0、Agentic AI 安全与 20+ 语言特定安全实践，防御向代码审查参考 | [agamm/claude-code-owasp](https://github.com/agamm/claude-code-owasp) |
 | `PHP_AUDIT_SKILLS` | ![GitHub Repo stars](https://img.shields.io/github/stars/yunmengya/PHP_AUDIT_SKILLS?style=for-the-badge&label=%E2%AD%90) | 2026-05-08 | PHP 代码审计 —— 基于 Agent Teams 多智能体协作，静态分析 + 动态追踪 + AI 辅助三重审计，覆盖 21 种漏洞类型 | [yunmengya/PHP_AUDIT_SKILLS](https://github.com/yunmengya/PHP_AUDIT_SKILLS) |
-| `repo-security-review` | ![GitHub Repo stars](https://img.shields.io/github/stars/Consensys/repo-security-review?style=for-the-badge&label=%E2%AD%90) | 2026-12-02 | Consensys 出品的仓库安全审查技能 —— 多阶段审查仓库代码与 Skill 文件中的安全问题 | [Consensys/repo-security-review](https://github.com/Consensys/repo-security-review) |
+| `repo-security-review` | ![GitHub Repo stars](https://img.shields.io/github/stars/Consensys/repo-security-review?style=for-the-badge&label=%E2%AD%90) | 2026-12-09 | Consensys 出品的仓库安全审查技能 —— 多阶段审查仓库代码与 Skill 文件中的安全问题 | [Consensys/repo-security-review](https://github.com/Consensys/repo-security-review) |
 
 ### 漏洞知识库
 
@@ -87,8 +87,8 @@
 
 | 技能 | Star | 更新时间 | 说明 | 仓库 |
 | --- | --- | --- | --- | --- |
-| `SkillSpector` | ![GitHub Repo stars](https://img.shields.io/github/stars/NVIDIA/SkillSpector?style=for-the-badge&label=%E2%AD%90) | 2026-12-04 | NVIDIA 出品的 Agent Skills 安全扫描器 —— 安装前检测 skills 中的提示注入、数据外传、恶意模式与供应链风险，支持 Claude Code / Codex / MCP skills | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) |
-| `SecOpsAgentKit` | ![GitHub Repo stars](https://img.shields.io/github/stars/AgentSecOps/SecOpsAgentKit?style=for-the-badge&label=%E2%AD%90) | 2026-04-15 | 安全运营（SecOps）工具包 —— 25+ 技能覆盖漏洞捕获、容器扫描、密钥泄露检测与安全策略执行，防御向安全运营自动化 | [AgentSecOps/SecOpsAgentKit](https://github.com/AgentSecOps/SecOpsAgentKit) |
+| `SkillSpector` | ![GitHub Repo stars](https://img.shields.io/github/stars/NVIDIA/SkillSpector?style=for-the-badge&label=%E2%AD%90) | 2026-12-09 | NVIDIA 出品的 Agent Skills 安全扫描器 —— 安装前检测 skills 中的提示注入、数据外传、恶意模式与供应链风险，支持 Claude Code / Codex / MCP skills | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) |
+| `SecOpsAgentKit` | ![GitHub Repo stars](https://img.shields.io/github/stars/AgentSecOps/SecOpsAgentKit?style=for-the-badge&label=%E2%AD%90) | 2026-12-09 | 安全运营（SecOps）工具包 —— 25+ 技能覆盖漏洞捕获、容器扫描、密钥泄露检测与安全策略执行，防御向安全运营自动化 | [AgentSecOps/SecOpsAgentKit](https://github.com/AgentSecOps/SecOpsAgentKit) |
 | `repo-forensics` | ![GitHub Repo stars](https://img.shields.io/github/stars/alexgreensh/repo-forensics?style=for-the-badge&label=%E2%AD%90) | 2026-12-08 | 离线安全扫描器 —— 审计 AI agent 仓库、skills、插件与 MCP server 的安全风险 | [alexgreensh/repo-forensics](https://github.com/alexgreensh/repo-forensics) |
 | `skill-security-scan` | ![GitHub Repo stars](https://img.shields.io/github/stars/huifer/skill-security-scan?style=for-the-badge&label=%E2%AD%90) | 2025-12-29 | Claude Skills 安全扫描命令行工具 —— 安装第三方 skill 前检测恶意命令、投毒与安全风险，防供应链攻击，附带技能安全分析文档 | [huifer/skill-security-scan](https://github.com/huifer/skill-security-scan) |
 
