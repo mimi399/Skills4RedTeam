@@ -10,13 +10,13 @@
 
 ## 社区技能推荐
 
-以下为社区开源的优秀安全技能，按 Star 数降序排列，数据更新于 2026-12-19。
+以下为社区开源的优秀安全技能，按 Star 数降序排列，数据更新于 2026-12-20。
 
 ### 攻防渗透
 
 | 技能 | Star | 更新时间 | 说明 | 仓库 |
 | --- | --- | --- | --- | --- |
-| `Claude-BugHunter` | ![GitHub Repo stars](https://img.shields.io/github/stars/elementalsouls/Claude-BugHunter?style=for-the-badge&label=%E2%AD%90) | 2026-12-19 | 红队 / 外部渗透漏洞挖掘技能包 —— 82 个 skill + 15 个 slash command + 681 份已披露报告模式（覆盖 24 类核心漏洞）+ 企业身份与基础设施攻击矩阵，聚焦 bug bounty 与红队行动方法论 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
+| `Claude-BugHunter` | ![GitHub Repo stars](https://img.shields.io/github/stars/elementalsouls/Claude-BugHunter?style=for-the-badge&label=%E2%AD%90) | 2026-12-20 | 红队 / 外部渗透漏洞挖掘技能包 —— 82 个 skill + 15 个 slash command + 681 份已披露报告模式（覆盖 24 类核心漏洞）+ 企业身份与基础设施攻击矩阵，聚焦 bug bounty 与红队行动方法论 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) |
 | `Claude-Red` | ![GitHub Repo stars](https://img.shields.io/github/stars/SnailSploit/Claude-Red?style=for-the-badge&label=%E2%AD%90) | 2026-11-17 | 37 个即插即用的攻击性安全技能 —— Web 攻击（SQLi/XSS/SSRF/SSTI/XXE）、Shellcode 编写、EDR 规避、漏洞利用开发、红队行动、OSINT、模糊测试等 | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) |
 | `raptor` | ![GitHub Repo stars](https://img.shields.io/github/stars/gadievron/raptor?style=for-the-badge&label=%E2%AD%90) | 2026-12-16 | 将 Claude Code 转为通用攻防安全 agent，覆盖侦察 → 入侵 → 横向移动 → 后渗透全流程，自动编排攻击链（疑为 GitHub Trending 榜首的全自动 AI 渗透测试员） | [gadievron/raptor](https://github.com/gadievron/raptor) |
 | `ctf-skills` | ![GitHub Repo stars](https://img.shields.io/github/stars/ljagiello/ctf-skills?style=for-the-badge&label=%E2%AD%90) | 2026-12-17 | CTF 全类别解题技能 —— 覆盖 Web 漏洞利用、二进制 Pwn、密码学、逆向、取证、OSINT 等题型，按挑战类型自动匹配方法论 | [ljagiello/ctf-skills](https://github.com/ljagiello/ctf-skills) |
@@ -34,8 +34,8 @@
 | `SecSkills` | ![GitHub Repo stars](https://img.shields.io/github/stars/Arenbai/SecSkills?style=for-the-badge&label=%E2%AD%90) | 2026-09-29 | 专业渗透测试技能模块 —— 严格遵循 PTES 标准，覆盖信息收集、漏洞利用、后渗透与免杀规避全阶段 | [Arenbai/SecSkills](https://github.com/Arenbai/SecSkills) |
 | `public-skills-builder` | ![GitHub Repo stars](https://img.shields.io/github/stars/Awarexone/public-skills-builder?style=for-the-badge&label=%E2%AD%90) | 2026-11-29 | 从 HackerOne 公开报告与 GitHub writeups 自动生成 bug bounty 技能 —— 覆盖 18 个漏洞类别，无需私有报告数据 | [Awarexone/public-skills-builder](https://github.com/Awarexone/public-skills-builder) |
 | `Claude-AD` | ![GitHub Repo stars](https://img.shields.io/github/stars/ADScanPro/Claude-AD?style=for-the-badge&label=%E2%AD%90) | 2026-08-25 | Active Directory 内网渗透方法论 —— 阶段顺序、环境约束、技术遥测与合规映射，覆盖 Kerberoasting、ADCS ESC1-17、DCSync、NTLM Relay；驱动 netexec/impacket/certipy/bloodyAD/BloodHound CE 标准工具链（skills + agents + slash commands） | [ADScanPro/Claude-AD](https://github.com/ADScanPro/Claude-AD) |
-| `kali-pentest` | ![GitHub Repo stars](https://img.shields.io/github/stars/x-glacier/kali-pentest?style=for-the-badge&label=%E2%AD%90) | 2026-06-25 | Kali Linux 渗透测试技能 —— 269 个 CLI 工具 14 类，agent 经 SSH/Docker 接入 Kali 后自主规划攻击路径、跨阶段整合分析并产出结构化报告；15 场景 playbook、授权检查与高危动作人工确认门，支持 Claude Code/OpenClaw/Hermes | [x-glacier/kali-pentest](https://github.com/x-glacier/kali-pentest) |
 | `web3-bug-bounty-hunting-ai-skills` | ![GitHub Repo stars](https://img.shields.io/github/stars/Awarexone/web3-bug-bounty-hunting-ai-skills?style=for-the-badge&label=%E2%AD%90) | 2026-11-29 | Web3 智能合约安全技能 —— 基于 2,749 份 Immunefi 报告与 681 个 DeFiHack 复现案例构建的 18 个 skill | [Awarexone/web3-bug-bounty-hunting-ai-skills](https://github.com/Awarexone/web3-bug-bounty-hunting-ai-skills) |
+| `kali-pentest` | ![GitHub Repo stars](https://img.shields.io/github/stars/x-glacier/kali-pentest?style=for-the-badge&label=%E2%AD%90) | 2026-06-25 | Kali Linux 渗透测试技能 —— 269 个 CLI 工具 14 类，agent 经 SSH/Docker 接入 Kali 后自主规划攻击路径、跨阶段整合分析并产出结构化报告；15 场景 playbook、授权检查与高危动作人工确认门，支持 Claude Code/OpenClaw/Hermes | [x-glacier/kali-pentest](https://github.com/x-glacier/kali-pentest) |
 | `av-evasion-skills` | ![GitHub Repo stars](https://img.shields.io/github/stars/bluechips-zhao/av-evasion-skills?style=for-the-badge&label=%E2%AD%90) | 2026-09-27 | Shellcode 免杀技能 v5.2 —— Indirect Syscall、ETW 补丁、Module Stomping、.text Code Cave、IPv4/XOR 混淆、HeapAlloc 缓冲等技术，从静态特征、行为轨迹、EDR 感知三层绕过主流杀软与 EDR（Python 处理脚本 + C Loader 完整生成链） | [bluechips-zhao/av-evasion-skills](https://github.com/bluechips-zhao/av-evasion-skills) |
 | `CkSKILLS` | ![GitHub Repo stars](https://img.shields.io/github/stars/zhaji2333/CkSKILLS?style=for-the-badge&label=%E2%AD%90) | 2026-12-11 | SRC 漏洞挖掘 Agent 技能体系 —— 系统级提示词 + 14 个专项安全测试 skill 知识库 | [zhaji2333/CkSKILLS](https://github.com/zhaji2333/CkSKILLS) |
 | `osint-skill` | ![GitHub Repo stars](https://img.shields.io/github/stars/smixs/osint-skill?style=for-the-badge&label=%E2%AD%90) | 2026-03-10 | OSINT 目标调查技能 —— 从一个名字出发生成带置信度评分的调查档案（经历图谱、关联网络），支持 Claude Code / OpenClaw / Codex | [smixs/osint-skill](https://github.com/smixs/osint-skill) |
@@ -53,7 +53,7 @@
 
 | 技能 | Star | 更新时间 | 说明 | 仓库 |
 | --- | --- | --- | --- | --- |
-| `reverse-skill` | ![GitHub Repo stars](https://img.shields.io/github/stars/zhaoxuya520/reverse-skill?style=for-the-badge&label=%E2%AD%90) | 2026-11-14 | 逆向/渗透/安全研究技能路由包 —— AI 自动路由（识别任务类型匹配方法论）+ 按需自举工具链 + 自动进化经验库；覆盖 Android/iOS/二进制/.NET/JS 逆向、恶意代码分析、Pwn、CTF（40+ 子技能）、固件 IoT、N-day、EDR 规避、API 安全、LLM 安全等 18+ 场景；支持 Claude Code / Kiro / Cursor / Cline 等 | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) |
+| `reverse-skill` | ![GitHub Repo stars](https://img.shields.io/github/stars/zhaoxuya520/reverse-skill?style=for-the-badge&label=%E2%AD%90) | 2026-12-20 | 逆向/渗透/安全研究技能路由包 —— AI 自动路由（识别任务类型匹配方法论）+ 按需自举工具链 + 自动进化经验库；覆盖 Android/iOS/二进制/.NET/JS 逆向、恶意代码分析、Pwn、CTF（40+ 子技能）、固件 IoT、N-day、EDR 规避、API 安全、LLM 安全等 18+ 场景；支持 Claude Code / Kiro / Cursor / Cline 等 | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) |
 | `android-reverse-engineering` | ![GitHub Repo stars](https://img.shields.io/github/stars/SimoneAvogadro/android-reverse-engineering-skill?style=for-the-badge&label=%E2%AD%90) | 2026-12-15 | Android APK/XAPK/JAR/AAR 逆向 —— jadx 反编译、Retrofit/OkHttp API 提取、调用流追踪、ProGuard 混淆分析 | [SimoneAvogadro/android-reverse-engineering-skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill) |
 | `reverse-engineering` | ![GitHub Repo stars](https://img.shields.io/github/stars/P4nda0s/reverse-skills?style=for-the-badge&label=%E2%AD%90) | 2026-05-06 | 二进制逆向工程 —— 配合 IDA-NO-MCP 导出反编译结果，分析函数符号、重建数据结构（rev-symbol / rev-struct） | [P4nda0s/reverse-skills](https://github.com/P4nda0s/reverse-skills) |
 | `android-reverse-engineering-codex` | ![GitHub Repo stars](https://img.shields.io/github/stars/CreditTone/android-reverse-engineering-skill?style=for-the-badge&label=%E2%AD%90) | 2026-05-07 | 专为 Codex 适配的 Android 逆向分析技能 —— jadx + Fernflower/Vineflower 反编译 APK/XAPK/JAR/AAR，梳理 Manifest/包结构/网络层/调用链，提取接口/URL/鉴权头/token/签名逻辑，并提供 Frida、抓包、JNI/SO 分析前的静态侦察方法（与同名 [SimoneAvogadro](https://github.com/SimoneAvogadro/android-reverse-engineering-skill) 的 Claude Code 版不同，本仓库面向 Codex） | [CreditTone/android-reverse-engineering-skill](https://github.com/CreditTone/android-reverse-engineering-skill) |
@@ -73,7 +73,7 @@
 | `code-audit` | ![GitHub Repo stars](https://img.shields.io/github/stars/3stoneBrother/code-audit?style=for-the-badge&label=%E2%AD%90) | 2026-02-13 | 通用代码审计 —— 支持 55+ 漏洞类型，双轨审计模型（自动化 + 专家模式），覆盖 Java/Python/Go/PHP/JS/C 等多语言 | [3stoneBrother/code-audit](https://github.com/3stoneBrother/code-audit) |
 | `claude-code-owasp` | ![GitHub Repo stars](https://img.shields.io/github/stars/agamm/claude-code-owasp?style=for-the-badge&label=%E2%AD%90) | 2026-11-04 | OWASP 安全规范技能 —— Top 10:2025、ASVS 5.0、Agentic AI 安全与 20+ 语言特定安全实践，防御向代码审查参考 | [agamm/claude-code-owasp](https://github.com/agamm/claude-code-owasp) |
 | `PHP_AUDIT_SKILLS` | ![GitHub Repo stars](https://img.shields.io/github/stars/yunmengya/PHP_AUDIT_SKILLS?style=for-the-badge&label=%E2%AD%90) | 2026-05-08 | PHP 代码审计 —— 基于 Agent Teams 多智能体协作，静态分析 + 动态追踪 + AI 辅助三重审计，覆盖 21 种漏洞类型 | [yunmengya/PHP_AUDIT_SKILLS](https://github.com/yunmengya/PHP_AUDIT_SKILLS) |
-| `repo-security-review` | ![GitHub Repo stars](https://img.shields.io/github/stars/Consensys/repo-security-review?style=for-the-badge&label=%E2%AD%90) | 2026-12-13 | Consensys 出品的仓库安全审查技能 —— 多阶段审查仓库代码与 Skill 文件中的安全问题 | [Consensys/repo-security-review](https://github.com/Consensys/repo-security-review) |
+| `repo-security-review` | ![GitHub Repo stars](https://img.shields.io/github/stars/Consensys/repo-security-review?style=for-the-badge&label=%E2%AD%90) | 2026-12-20 | Consensys 出品的仓库安全审查技能 —— 多阶段审查仓库代码与 Skill 文件中的安全问题 | [Consensys/repo-security-review](https://github.com/Consensys/repo-security-review) |
 
 ### 漏洞知识库
 
